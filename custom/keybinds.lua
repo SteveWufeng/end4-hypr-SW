@@ -3,6 +3,9 @@
 
 hl.bind("CTRL+SUPER+ALT+Slash", hl.dsp.exec_cmd("xdg-open ~/.config/hypr/custom/keybinds.lua"), {description = "Edit user keybinds"} )
 
+hl.bind("SUPER + F7", hl.dsp.exec_cmd("$HOME/.config/hypr/custom/scripts/cycle-display.sh"),
+    { description = "Display: Cycle internal / both / external" })
+
 -- Suppress the tap-Super overview when any other input happens while Super is held.
 -- Hyprland's lua API forbids `catchall` outside submaps (upstream dots-hyprland uses
 -- `binditn = SUPER, catchall, ...`), so any key pressed with Super held is handled via
