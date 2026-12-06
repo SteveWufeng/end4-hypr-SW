@@ -1,0 +1,4 @@
+scheme/current.conf
+scheme/current.lua
+*.old
+*.bak
